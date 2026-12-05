@@ -1,0 +1,129 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.box1 {
+    display: flex;
+    flex-direction: column;
+    height: 100px;
+    width: 100px;
+    gap: 10px;
+}
+
+.box2 {
+    position: relative;
+    top: -99px;
+    left: 110px;
+
+
+}
+
+.greentext {
+    font-weight: 600;
+    font-size: 32px;
+    position: relative;
+    left: 734px;
+    top: -844px;
+    color: green;
+}
+
+.nike {
+    font-weight: 600;
+    font-size: 39px;
+    position: relative;
+    left: 734px;
+    top: -838px;
+
+}
+
+.men {
+    font-size: 26px;
+    color: rgba(0, 0, 0, 0.5);
+    font-weight: 600;
+    position: relative;
+    left: 735px;
+    top: -832px;
+}
+
+h2 {
+    font-size: 36px;
+    font-weight: 600;
+    position: relative;
+    left: 735px;
+    top: -832px;
+}
+
+p {
+    font-size: 26px;
+    font-weight: 600;
+    color: rgba(0, 0, 0, 0.5);
+    position: relative;
+    top: -826px;
+    left: 735px;
+}
+
+.images {
+    position: relative;
+    top: -818px;
+    left: 732px;
+}
+.box3{
+    height: 47px;
+    width: 204px;
+    background-color: white;
+    border: 2px solid black;
+    border-radius: 4px;
+    font-size: 18px;
+    font-weight: 500;
+    color: #222;
+    cursor: pointer;
+    position: relative;
+    top: -811px;
+    left: 734px;
+   
+    
+}
+.box4{
+    font-size: 22px;
+    font: 500px;
+    position: relative;
+    left: 755px;
+    top: -798px;
+    
+
+}
+.box5{
+    font-size: 22px;
+    font: 500px;
+    position: relative;
+    left: 984px;
+    top: -821px;
+
+}
+.container{
+    display: block;
+    width: 264px;
+    height: 50px;
+    border-radius: 25px;
+    background-color: white;
+    cursor: pointer;
+    position: relative;
+    top: -785px;
+    left: 812px;
+    gap: 10px;
+}
+.container1:hover{
+    background-color: black;
+    opacity: 0.8;
+    font-size: 19px;
+    color: white;
+}
+ .container2:hover{
+    background-color: black;
+    opacity: 0.8;
+    font-size: 19px;
+    color: white;
+
+ }
